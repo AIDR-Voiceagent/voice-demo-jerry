@@ -1,12 +1,48 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Voice Demo Jerry</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dein AI-Agent</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            font-size: 18px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
 </head>
 <body>
-  <h1>Voice Demo Jerry</h1>
-  <!-- Füge hier deinen Vapi Widget Code ein -->
+    <div class="box">
+        <h1>Dein persönlicher AI-Agent</h1>
+        <p>Nutze den Agenten unten und teste alle Funktionen live.</p>
+    </div>
+
+    <!-- WAPI WIDGET - Deine wichtige Stelle -->
+    <vapi-widget 
+        assistant-id="9939aaaf-23ff-490a-8daf-665758ff117b" 
+        public-key="3857a4fd-9664-470b-b523-759ca2db2753">
+    </vapi-widget>
+
+    <script
+      src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js"
+      async
+      type="text/javascript"
+    ></script>
 </body>
 </html>
